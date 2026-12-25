@@ -23,7 +23,8 @@ yarn-error.log
 !.vscode/extensions.json
 
 # Claude preview config (local)
-.claude/
+.claude/*
+!.claude/skills/
 
 # Tests
 /coverage
